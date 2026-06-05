@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PuzzleHandler : MonoBehaviour
 {
@@ -15,5 +16,9 @@ public class PuzzleHandler : MonoBehaviour
     public void Hormone()
     {
         puzzle.AddToPlant(1, 5, 1);
+    }
+    public void Restart()
+    {
+        SceneManager.LoadScene("SampleScene");
     }
 }
